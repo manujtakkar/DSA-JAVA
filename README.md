@@ -6,7 +6,7 @@ My 5-month DSA practice log (Dec 2026 – Apr 2027): about 215 LeetCode problems
 
 | Topic | Problems | Solved |
 |---|---|---|
-| [Warm-up](00-warmup/) | 2 | 1 |
+| [Warm-up](00-warmup/) | 2 | 2 |
 | [Arrays & Strings](01-arrays-strings/) | 13 | 0 |
 | [Hashing](02-hashing/) | 10 | 0 |
 | [Two Pointers](03-two-pointers/) | 9 | 0 |
