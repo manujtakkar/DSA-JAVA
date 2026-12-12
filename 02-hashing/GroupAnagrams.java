@@ -3,7 +3,7 @@
 // Idea: anagrams share the same letter counts; build a key like "a1e1t1" from an int[26]
 //       count and group words in HashMap<key, List<word>>
 // Time: O(n * k) for n words of length k (no sorting)   Space: O(n * k)
-// Solved on my own? Yes   Date: 2026-12-12
+// Solved on my own? With hint (approach from lesson)   Date: 2026-12-12
 // Revisions: Day +3 [ ]  Day +7 [ ]  Day +21 [ ]
 
 import java.util.*;

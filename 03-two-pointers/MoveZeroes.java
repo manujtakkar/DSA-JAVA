@@ -3,7 +3,7 @@
 // Idea: left marks where the next non-zero goes; right scans; swapping each non-zero to
 //       left keeps the non-zero order and pushes zeros to the end
 // Time: O(n)   Space: O(1)
-// Solved on my own? Yes   Date: 2026-12-12
+// Solved on my own? With hint (approach from lesson)   Date: 2026-12-12
 // Revisions: Day +3 [ ]  Day +7 [ ]  Day +21 [ ]
 
 class Solution {

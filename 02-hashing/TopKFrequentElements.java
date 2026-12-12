@@ -3,7 +3,7 @@
 // Idea: count with a HashMap; bucket[f] holds numbers seen f times (f <= n);
 //       walk buckets from high to low until k numbers are collected
 // Time: O(n)   Space: O(n)
-// Solved on my own? Yes   Date: 2026-12-12
+// Solved on my own? With hint (approach from lesson)   Date: 2026-12-12
 // Revisions: Day +3 [ ]  Day +7 [ ]  Day +21 [ ]
 
 import java.util.*;
