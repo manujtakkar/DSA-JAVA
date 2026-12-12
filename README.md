@@ -8,8 +8,8 @@ My 5-month DSA practice log (Dec 2026 – Apr 2027): about 215 LeetCode problems
 |---|---|---|
 | [Warm-up](00-warmup/) | 2 | 2 |
 | [Arrays & Strings](01-arrays-strings/) | 13 | 1 |
-| [Hashing](02-hashing/) | 10 | 3 |
-| [Two Pointers](03-two-pointers/) | 9 | 0 |
+| [Hashing](02-hashing/) | 10 | 5 |
+| [Two Pointers](03-two-pointers/) | 9 | 1 |
 | [Sliding Window](04-sliding-window/) | 10 | 0 |
 | [Binary Search](05-binary-search/) | 12 | 0 |
 | [Recursion & Backtracking](06-recursion-backtracking/) | 12 | 0 |
