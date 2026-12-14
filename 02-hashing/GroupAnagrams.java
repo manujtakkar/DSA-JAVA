@@ -4,7 +4,9 @@
 //       count and group words in HashMap<key, List<word>>
 // Time: O(n * k) for n words of length k (no sorting)   Space: O(n * k)
 // Solved on my own? With hint (approach from lesson)   Date: 2026-12-12
-// Revisions: Day +3 [ ]  Day +7 [ ]  Day +21 [ ]
+// Redo: 2026-12-14 - re-coded after the video, understood line by line
+// Video: https://www.youtube.com/watch?v=vzdNOK2oB2E
+// Revisions: Day +3 [x] (redo 14 Dec)  Day +7 [ ]  Day +21 [ ]
 
 import java.util.*;
 
