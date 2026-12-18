@@ -4,7 +4,9 @@
 //       walk buckets from high to low until k numbers are collected
 // Time: O(n)   Space: O(n)
 // Solved on my own? With hint (approach from lesson)   Date: 2026-12-12
-// Revisions: Day +3 [ ]  Day +7 [ ]  Day +21 [ ]
+// Redo: 2026-12-15 - re-coded after the video, understood buckets line by line
+// Video: https://www.youtube.com/watch?v=YPTqKIgVk-k
+// Revisions: Day +3 [x] (redo 15 Dec)  Day +7 [ ]  Day +21 [ ]
 
 import java.util.*;
 
